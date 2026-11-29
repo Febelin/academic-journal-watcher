@@ -1,0 +1,101 @@
+学术期刊监控日报（Academic Journal Watcher）
+生成时间：2026-11-29 21:59
+
+【个性化推荐】根据你的研究兴趣挑出的最新学术文章：
+
+- [Information Systems Research] (78 分)
+    时间: NaT
+    标题: Impact of Data Privacy Regulations on Recommender Systems Performance
+    标题: 数据隐私法规对推荐系统性能的影响
+    摘要: Information Systems Research, Ahead of Print. <br />
+    摘要: 《信息系统研究》，预出版。
+    链接: https://pubsonline.informs.org/doi/abs/10.1287/isre.2024.1230?af=R
+
+- [Information Systems Research] (35 分)
+    时间: NaT
+    标题: “Generate” the Future of Work Through AI: Empirical Evidence from Online Labor Markets
+    标题: 通过人工智能“生成”工作的未来：来自在线劳动力市场的经验证据
+    摘要: Information Systems Research, Ahead of Print. <br />
+    摘要: 《信息系统研究》，预出版。
+    链接: https://pubsonline.informs.org/doi/abs/10.1287/isre.2023.0461?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (35 分)
+    时间: 2026-11-18 05:49:38+00:00
+    标题: Social epistemology: A historical review of key developments. An annual review of information science and technology (ARIST) paper
+    标题: 社会认识论：关键发展的历史回顾。信息科学与技术年度评论（ARIST）论文
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 《信息科学与技术协会杂志》，早期预览版。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70141?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (35 分)
+    时间: 2026-11-27 13:24:53+00:00
+    标题: Large language models for post‐publication peer review: Evidence from expert recommendations and citation indicators
+    标题: 大型语言模型在出版后同行评审中的应用：来自专家推荐和引用指标的证据
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 《信息科学与技术协会杂志》，早期预览版。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70139?af=R
+
+- [Information Systems Research] (35 分)
+    时间: NaT
+    标题: Navigating the Sea of Reviews: Unveiling the Effects of Introducing AI-Generated Summaries in E-Commerce
+    标题: 在评论的海洋中航行：揭示在电子商务中引入人工智能生成摘要的影响
+    摘要: Information Systems Research, Ahead of Print. <br />
+    摘要: 《信息系统研究》，预出版。
+    链接: https://pubsonline.informs.org/doi/abs/10.1287/isre.2024.1282?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (35 分)
+    时间: 2026-11-16 09:42:02+00:00
+    标题: “So how can we archive when we don't know where to put it?” How everyday research data management practices shape what becomes archivable
+    标题: “那么，当我们不知道把东西放在哪里时，又该如何归档呢？”日常研究数据管理实践如何塑造可归档的内容
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 《信息科学与技术协会杂志》，早期预览版。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70143?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (35 分)
+    时间: 2026-11-24 06:51:04+00:00
+    标题: The transdisciplinary travel of social‐scientific knowledge and payoffs of SocSci‐Citers
+    标题: 社会科学知识的跨学科传播与社科引用者的收益
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 《信息科学与技术协会杂志》，早期预览版。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70142?af=R
+
+- [Information Systems Research] (25 分)
+    时间: NaT
+    标题: Campaigns That Click: Unleashing the Power of Push Notifications on Mobile Apps
+    标题: 点击即达的营销活动：释放移动应用推送通知的力量
+    摘要: Information Systems Research, Ahead of Print. <br />
+    摘要: 《信息系统研究》，预出版。
+    链接: https://pubsonline.informs.org/doi/abs/10.1287/isre.2024.0917?af=R
+
+- [Information Systems Research] (15 分)
+    时间: NaT
+    标题: Technology-Mediated Services in Healthcare: Evaluating Telehealth Delivery Models for Underserved Populations
+    标题: 医疗保健中的技术中介服务：评估面向弱势群体的远程医疗服务模式
+    摘要: Information Systems Research, Ahead of Print. <br />
+    摘要: 《信息系统研究》，预出版。
+    链接: https://pubsonline.informs.org/doi/abs/10.1287/isre.2024.1104?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (15 分)
+    时间: 2026-11-19 04:50:10+00:00
+    标题: Improving collection data: Documenting women's contributions to transformative data work in museums
+    标题: 改善藏品数据：记录女性在博物馆变革性数据工作中的贡献
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 《信息科学与技术协会杂志》，早期预览版。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70137?af=R
+
+- [Information Systems Research] (15 分)
+    时间: NaT
+    标题: Mobile Location-Based Recommendation Systems and Local Businesses: Evidence from the Restaurant Industry
+    标题: 基于位置的移动推荐系统与本地企业：来自餐饮业的证据
+    摘要: Information Systems Research, Ahead of Print. <br />
+    摘要: 《信息系统研究》，预出版。
+    链接: https://pubsonline.informs.org/doi/abs/10.1287/isre.2025.1970?af=R
+
+- [American Sociological Review] (8 分)
+    时间: NaT
+    标题: Rising Wages and the Decline of Low-Wage Work
+    标题: 工资上涨与低薪工作的减少
+    摘要: American Sociological Review, Ahead of Print. <br />From 2014 to 2024, the share of U.S. hourly workers paid below $15 in real terms fell by two-thirds, from 38 percent to 13 percent. Why? We first distinguish the entry and exit of employers—wherein high-paying employers have supplanted low-paying ones—...
+    摘要: 《美国社会学评论》，提前在线出版。  
+2014年至2024年，美国时薪工人中实际收入低于15美元的比例下降了三分之二，从38%降至13%。原因何在？我们首先区分了雇主的进入与退出——即高薪雇主取代了低薪雇主——……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00031224261500693?af=R
