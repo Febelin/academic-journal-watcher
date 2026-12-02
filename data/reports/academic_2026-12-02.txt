@@ -1,0 +1,101 @@
+学术期刊监控日报（Academic Journal Watcher）
+生成时间：2026-12-02 12:48
+
+【个性化推荐】根据你的研究兴趣挑出的最新学术文章：
+
+- [New Media & Society] (88 分)
+    时间: 2026-06-02 12:07:13+00:00
+    标题: The politics of artificial intelligence alignment: Public reactions to AI moderation in the case of Google’s Gemini
+    标题: 人工智能对齐的政治学：以谷歌Gemini为例看公众对人工智能审核的反应
+    摘要: New Media & Society, Ahead of Print. <br />This study tests how a prominent artificial intelligence (AI) product failure influences public attitudes, focusing on Google Gemini’s generation of controversial images. Drawing on the AI alignment literature, we distinguish three moderation goals that ...
+    摘要: 《新媒体与社会》预出版。  
+本研究检验了一次重大人工智能产品故障如何影响公众态度，聚焦于谷歌Gemini生成争议性图像的事件。基于人工智能对齐文献，我们区分了三种 moderation 目标，即……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261449271?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (88 分)
+    时间: 2026-05-22 08:42:08+00:00
+    标题: Who fuels the fire? Predicting amplifiers, copycats, and attenuators in the networked spread of toxicity in immigration discourse
+    标题: 谁在火上浇油？预测移民话语中有毒内容网络化传播中的放大者、模仿者与减弱者
+    摘要: New Media & Society, Ahead of Print. <br />Drawing on Moral Foundations Theory and recent network diffusion studies, we examine the toxicity spread in US immigration-related discourse on X (N= 305,878 tweets, January 2021 to April 2024). Using AI-assisted content analysis, this study examines how ...
+    摘要: 《新媒体与社会》，预出版。<br />基于道德基础理论与近期网络扩散研究，我们考察了X平台上美国移民相关话语中的毒性传播（N=305,878条推文，2021年1月至2024年4月）。本研究运用人工智能辅助的内容分析，探讨了……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261447866?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (88 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: Conspirative nudge: Visual dynamics, far-right engagement, and alt-tech infrastructures on Telegram during Brazil’s 2022 election day
+    标题: 阴谋性助推：2022年巴西选举日期间Telegram上的视觉动态、极右翼参与及另类技术基础设施
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6718-6749, December 2026. <br />This study investigates how images circulated in Brazilian far-right Telegram groups during the 2022 presidential runoff. Combining transformer-based computer-vision clustering with qualitative analysis, we analysed 5,384 unique images within 78,032 ...
+    摘要: 《新媒体与社会》第28卷第12期，第6718-6749页，2026年12月。<br />本研究考察2022年总统决选期间巴西极右翼Telegram群组中传播的图像。结合基于Transformer的计算机视觉聚类与定性分析，我们分析了78,032条……中的5,384张独特图像。
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448251405274?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (88 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: ‘Are we going the way of screwtube?’: Alt-tech imaginaries, platform infrastructuralization, and Rumble use during the 2024 US presidential election
+    标题: “我们是否正走上‘螺丝管’的老路？”：另类技术想象、平台基础设施化与2024年美国总统选举期间的Rumble使用
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6773-6803, December 2026. <br />Alt-tech platforms constitute spaces of community building and ideological amplification for proponents of reactionary and far-right politics. As alt-tech platforms grow and scale, however, they can undergo infrastructural transformations—diversifying ...
+    摘要: 《新媒体与社会》第28卷第12期，第6773-6803页，2026年12月。<br />另类技术平台为反动和极右政治的拥护者构建了社群建设和意识形态放大的空间。然而，随着另类技术平台的发展和扩张，它们可能经历基础设施转型——多元化……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261468207?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (85 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: Ports of illiberalism: Cross-platform diffusion of far right, conspiratorial, and reactionary Rumble videos on Facebook
+    标题: 非自由主义的港口：极右翼、阴谋论和反动Rumble视频在Facebook上的跨平台传播
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6651-6671, December 2026. <br />Alt-tech platforms like Rumble are a critical part of the illiberal public sphere where extremist and ideological communities converge. Despite their seeming isolation, alt-tech content penetrates big-tech platforms through parallel ports—socio-technical ...
+    摘要: 《新媒体与社会》第28卷第12期，第6651-6671页，2026年12月。<br />像Rumble这样的另类科技平台是非自由公共领域的关键组成部分，极端主义和意识形态社群在此汇聚。尽管看似孤立，另类科技内容却通过平行端口——社会技术……渗透进大型科技平台。
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448251405281?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (85 分)
+    时间: 2026-05-02 09:16:52+00:00
+    标题: Echo chamber dynamics on social media
+    标题: 社交媒体上的回音室效应动态
+    摘要: New Media & Society, Ahead of Print. <br />Research on echo chambers has produced mixed support for the “echo chamber hypothesis,” partly because this complex phenomenon cannot be reduced to a single testable claim. To move the field forward, it is necessary to examine its internal dynamics. ...
+    摘要: 《新媒体与社会》提前在线出版。<br />关于回声室的研究对“回声室假说”的支持程度不一，部分原因在于这一复杂现象无法被简化为单一可检验的命题。为推动该领域发展，有必要考察其内部动态。……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261441872?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (82 分)
+    时间: 2026-09-05 08:22:46+00:00
+    标题: Cross-platformization: How U.S. right-leaning media curate their posts on Twitter and Truth Social
+    标题: 跨平台化：美国右倾媒体如何在推特和Truth Social上策划他们的帖子
+    摘要: New Media & Society, Ahead of Print. <br />This study examines how seven right-leaning media organizations utilize cross-platformization strategies to reach audiences across multiple platforms; in this case, Twitter and Truth Social. Focusing on both content volume and story packaging, we collect ...
+    摘要: 《新媒体与社会》，预出版。<br />本研究考察七家右倾媒体组织如何运用跨平台化策略，在多个平台（此处指推特和Truth Social）上触达受众；研究聚焦内容数量与故事包装两方面，我们收集……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261470889?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (82 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: Alt-tech everywhere: From fringe platforms to infrastructural condition
+    标题: 另类科技无处不在：从边缘平台到基础设施状况
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6619-6631, December 2026. <br />This special issue argues that so-called “alt-tech” has shifted from a fringe platform ecosystem into a broader infrastructural condition shaping contemporary political communication. While earlier research treated alt-tech as a parallel system emerging ...
+    摘要: 《新媒体与社会》第28卷第12期，第6619-6631页，2026年12月。本期特刊认为，所谓的“另类科技”已从边缘平台生态系统转变为塑造当代政治传播的更广泛基础设施条件。尽管早期研究将另类科技视为一个平行系统而出现……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261443291?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (78 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: Movement to mass-murder: Understanding online radicalisation in the alt-tech ecosystem through the ‘Passages’ of users from 4chan to 8chan
+    标题: 从运动到大规模谋杀：通过用户从4chan到8chan的“通道”理解另类科技生态系统中的网络激进化
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6827-6857, December 2026. <br />This article explores mass user migrations between two alt-tech platforms: 4chan and 8chan, as a result of instances of perceived deplatforming surrounding Gamergate in 2014 and a series of mass-shootings in 2019. It finds that deplatforming can intensify ...
+    摘要: 《新媒体与社会》第28卷第12期，第6827-6857页，2026年12月。<br />本文探讨了2014年围绕玩家门事件以及2019年一系列大规模枪击事件所引发的感知上的去平台化现象，导致两个替代技术平台——4chan和8chan之间出现大规模用户迁移。研究发现，去平台化可能加剧……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261420827?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (78 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: The fringification of funding: Monetization strategies within the Italian anti-mainstream Telegramsphere
+    标题: 资金边缘化：意大利反主流Telegram圈层中的货币化策略
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6804-6826, December 2026. <br />This study examines monetization practices within the Italian anti- mainstream Telegramsphere. By situating these practices within the rise of Alt-Tech platforms and “fringification” dynamics, the article contributes to understanding how fringe publics ...
+    摘要: 《新媒体与社会》第28卷第12期，第6804-6826页，2026年12月。本研究考察意大利反主流Telegram圈层中的盈利实践。通过将这些实践置于另类科技平台兴起与“边缘化”动态的背景中，本文有助于理解边缘公众如何……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448251391738?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (78 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: Deplatforming health misinformers: How telegram is leveraged to foster collective identity and shared purpose in the alt-health community
+    标题: 去平台化健康虚假信息传播者：电报如何被利用以在另类健康社区中培养集体认同与共同目标
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6750-6772, December 2026. <br />As the COVID-19 pandemic raged, mainstream social media platforms like Facebook and Instagram attempted to curb the spread of health misinformation by deplatforming prominent groups that trade in conspiracy theories and “alt-health” misinformation. ...
+    摘要: 《新媒体与社会》第28卷第12期，第6750-6772页，2026年12月。<br />新冠疫情肆虐之际，Facebook和Instagram等主流社交媒体平台试图通过封禁传播阴谋论和“另类健康”虚假信息的知名团体，来遏制健康虚假信息的扩散。……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261502556?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (78 分)
+    时间: 2026-11-26 12:23:45+00:00
+    标题: Mirror worlds and misogyny: A mixed-methods analysis of incel discourse across mainstream and alt-tech platforms
+    标题: 镜像世界与厌女症：对主流与另类技术平台上非自愿独身者话语的混合方法分析
+    摘要: New Media & Society, Volume 28, Issue 12, Page 6672-6692, December 2026. <br />This article analyzes incel discourse as both an affective and ideological system across mainstream and alt-tech platforms, specifically Reddit and Incels.is. Drawing on a Computational Grounded Theory approach, I combine BERTopic modeling with ...
+    摘要: 《新媒体与社会》第28卷第12期，第6672-6692页，2026年12月。本文分析非自愿独身者话语在主流平台与另类技术平台（具体为Reddit和Incels.is）上作为一种情感与意识形态体系的表现。基于计算扎根理论方法，我将BERTopic建模与……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448251391737?ai=pih&mi=3fnskx&af=R
