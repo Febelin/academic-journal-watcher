@@ -1,0 +1,100 @@
+学术期刊监控日报（Academic Journal Watcher）
+生成时间：2026-12-16 07:15
+
+【个性化推荐】根据你的研究兴趣挑出的最新学术文章：
+
+- [New Media & Society] (82 分)
+    时间: 2026-12-08 12:45:35+00:00
+    标题: Metaphors of integrity work at Meta
+    标题: Meta公司诚信工作的隐喻
+    摘要: New Media & Society, Ahead of Print. <br />This article examines how platform governance is conceptualised and justified within Meta through the metaphors used by employees dedicated to what the company terms ‘integrity’ or the practices aimed at mitigating platform harms. Drawing primarily on the ...
+    摘要: 《新媒体与社会》，预出版。<br />本文探讨了Meta公司内部如何通过致力于公司所称“诚信”工作（即旨在减轻平台危害的实践）的员工所使用的隐喻，来构想和论证平台治理。主要基于……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261510603?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (72 分)
+    时间: 2026-12-09 11:58:49+00:00
+    标题: Desiderata for theories of human–AI interaction in communication research
+    标题: 传播研究中人机交互理论的期望特征
+    摘要: New Media & Society, Ahead of Print. <br />The rapid diffusion of artificial intelligence (AI) technologies has revealed a gap between empirical work and theoretical development. This study conducts a meta-theoretical audit of human–AI interaction (HAII) research through a content analysis of 120 ...
+    摘要: 《新媒体与社会》，预出版。<br />人工智能（AI）技术的迅速扩散揭示了实证研究与理论发展之间的差距。本研究通过对120篇...的内容分析，对人机交互（HAII）研究进行了元理论审计。
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261509887?ai=pih&mi=3fnskx&af=R
+
+- [American Sociological Review] (35 分)
+    时间: 2026-12-09 12:02:20+00:00
+    标题: Beyond Extrapolation: Addressing Lack of Common Support in Sociological Research
+    标题: 超越外推：社会学研究中共同支持缺失的应对
+    摘要: American Sociological Review, Volume 91, Issue 6, Page 1062-1079, December 2026. <br />A lack of common support can threaten the validity of empirical results. This occurs when the joint distributions of the covariates in one’s data exhibit sparse regions. Regression models use parametric assumptions to extrapolate over sparse data spaces. ...
+    摘要: 《美国社会学评论》，第91卷，第6期，第1062-1079页，2026年12月。<br />缺乏共同支撑可能威胁实证结果的有效性。当数据中协变量的联合分布出现稀疏区域时，就会出现这种情况。回归模型使用参数假设来对稀疏数据空间进行外推。
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00031224261502253?af=R
+
+- [Information Systems Research] (35 分)
+    时间: 2026-12-09 08:00:00+00:00
+    标题: Facade of Trust: The Impact of Adopting AI-Enhanced Profile Pictures on Trust
+    标题: 信任的表象：采用人工智能增强的个人资料图片对信任的影响
+    摘要: Information Systems Research, Ahead of Print. <br />
+    摘要: 信息系统研究，提前在线出版。
+    链接: https://pubsonline.informs.org/doi/abs/10.1287/isre.2023.0431?af=R
+
+- [New Media & Society] (35 分)
+    时间: 2026-12-09 11:58:47+00:00
+    标题: Platforms that bind: The transformation of intimacy in three-generation European families
+    标题: 联结的平台：欧洲三代家庭中亲密关系的转变
+    摘要: New Media & Society, Ahead of Print. <br />Platformization increasingly organizes family life through digital infrastructures that mediate communication, coordination, care, and relationships, yet its implications for intimacy across generations remain underexplored. Based on a qualitative, cross-...
+    摘要: 《新媒体与社会》，预出版。<br />平台化日益通过数字基础设施组织家庭生活，这些基础设施中介着沟通、协调、照护与关系，然而其对代际亲密关系的影响仍未被充分探讨。基于一项定性、跨...
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261513088?ai=pih&mi=3fnskx&af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (25 分)
+    时间: NaT
+    标题: Echoes from history: Understanding archival silences around the Rock Springs Massacre
+    标题: 历史的回响：理解岩泉惨案周围的档案沉默
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 信息科学与技术协会杂志，早期预览版。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70149?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (18 分)
+    时间: NaT
+    标题: Scaling up misregistered metadata detection: Finding sneaked and duplicated references
+    标题: 扩大错位元数据检测规模：发现偷渡和重复引用
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 信息科学与技术协会杂志，早期视图。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70144?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (18 分)
+    时间: NaT
+    标题: Revisiting information culture: A bilingual and multilevel conceptual review—An Annual Review of Information Science and Technology (ARIST) paper
+    标题: 重新审视信息文化：双语与多层次概念综述——一篇《信息科学与技术年度评论》（ARIST）论文
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 信息科学与技术协会杂志，早期视图。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70151?af=R
+
+- [New Media & Society] (18 分)
+    时间: 2026-12-08 07:21:19+00:00
+    标题: “It’s a battle to agree on something”: Doing family in the age of streaming platforms
+    标题: “达成共识是一场战斗”：流媒体平台时代的家庭生活构建
+    摘要: New Media & Society, Ahead of Print. <br />As streaming platforms are gaining significant traction worldwide, it becomes essential to understand how they are integrated into family lives. Inspired by practice theories, we explore how and under what conditions streaming practices are organized as a ...
+    摘要: 《新媒体与社会》，预出版。<br />随着流媒体平台在全球范围内获得显著关注，理解它们如何融入家庭生活变得至关重要。受实践理论启发，我们探讨流媒体实践是如何以及在何种条件下被组织为一种……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261509801?ai=pih&mi=3fnskx&af=R
+
+- [American Sociological Review] (15 分)
+    时间: 2026-12-09 01:14:33+00:00
+    标题: Black Consciousness and the Politics of Racial Autonomy
+    标题: 黑人意识与种族自治政治
+    摘要: American Sociological Review, Ahead of Print. <br />How can movements harness the catalytic power of racial identity without amplifying racial division? This article revisits South Africa’s Black Consciousness Movement, drawing on in-depth interviews with former Black Consciousness Movement activists and ...
+    摘要: 《美国社会学评论》，提前在线出版。<br />社会运动如何在不加剧种族分裂的情况下，发挥种族身份的催化作用？本文重新审视南非的黑人意识运动，基于对前黑人意识运动活动家的深度访谈及……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00031224261503543?af=R
+
+- [American Sociological Review] (12 分)
+    时间: 2026-12-09 12:02:20+00:00
+    标题: Entangled Expectations in Temporal Maps of Climate Change
+    标题: 气候变化时间图中的纠缠预期
+    摘要: American Sociological Review, Volume 91, Issue 6, Page 1080-1089, December 2026. <br />We agree with Auspurg and Brüderl’s (2026) recommendation that sociologists should pay more attention to the positivity assumption even outside of causal inference. Reassessing our original article, our main arguments nonetheless hold. Their comment ...
+    摘要: 《美国社会学评论》，第91卷，第6期，第1080-1089页，2026年12月。<br />我们赞同Auspurg和Brüderl（2026）的建议，即社会学家即使在因果推断之外也应更加关注 positivity 假设。重新评估我们最初的论文，我们的主要论点仍然成立。他们的评论……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00031224261501373?af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (12 分)
+    时间: NaT
+    标题: Organizational structure and the research of US library and information science schools
+    标题: 美国图书馆与信息科学学院的组织结构与研究
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 信息科学与技术协会杂志，早期视图。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70150?af=R
