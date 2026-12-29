@@ -1,0 +1,100 @@
+学术期刊监控日报（Academic Journal Watcher）
+生成时间：2026-12-29 21:41
+
+【个性化推荐】根据你的研究兴趣挑出的最新学术文章：
+
+- [American Sociological Review] (72 分)
+    时间: 2026-12-22 09:14:02+00:00
+    标题: How Do Institutions Interpret Social Media? Evidence from the Criminal Legal System
+    标题: 机构如何解读社交媒体？来自刑事法律系统的证据
+    摘要: American Sociological Review, Ahead of Print. <br />Institutional actors—from school administrators, hiring managers, and insurance adjusters to immigration officers, police, attorneys, and judges—increasingly draw on social media content to make consequential decisions amid incomplete and ambiguous ...
+    摘要: 《美国社会学评论》，提前在线出版。<br />制度性行动者——从学校管理者、招聘经理、保险理赔员到移民官员、警察、律师和法官——越来越多地利用社交媒体内容，在信息不完整且模糊的情况下做出具有重大影响的决策……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00031224261503545?af=R
+
+- [New Media & Society] (72 分)
+    时间: 2026-12-16 09:04:32+00:00
+    标题: Governing platform power: Interlocking directorates in the media network economy
+    标题: 治理平台权力：媒体网络经济中的连锁董事
+    摘要: New Media & Society, Ahead of Print. <br />While scholarship on media concentration and platform power has emphasized ownership and revenue, this article argues that corporate dominance is also reproduced through governance networks, specifically interlocking directorates. Combining graph theory ...
+    摘要: 《新媒体与社会》，提前在线出版。<br />尽管关于媒体集中度和平台权力的学术研究强调了所有权和收入，本文认为企业主导地位也通过治理网络，特别是连锁董事制度得以再生产。结合图论……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261512638?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (62 分)
+    时间: 2026-12-18 09:15:35+00:00
+    标题: Facing Identity: The formation and performance of identity via Face-based Artificial Intelligence technologies
+    标题: 面对身份：基于人脸人工智能技术的身份形成与表现
+    摘要: New Media & Society, Ahead of Print. <br />Early scholarship on the textual Internet explored how identity can be constructed and performed in digital spaces. Today, the digital not only centers the visual, but specifically the face. This article develops the concept of “digital faciality culture,”...
+    摘要: 《新媒体与社会》，提前在线出版。<br />早期关于文本互联网的学术研究探讨了身份如何在数字空间中构建与表现。如今，数字领域不仅以视觉为中心，更是特别聚焦于面部。本文提出“数字面部文化”这一概念，...
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261513092?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (62 分)
+    时间: 2026-12-16 09:02:53+00:00
+    标题: Understanding manosphere podcasts as an ecosystem: Structure and substantive content across mainstream and outcast platforms
+    标题: 将男性圈播客理解为一个生态系统：主流与边缘平台的结构与实质性内容
+    摘要: New Media & Society, Ahead of Print. <br />Focusing on the multifaceted Brazilian manosphere and the Red Pill philosophy (TRP), this article offers an analytical framework for understanding the structural characteristics and substantive content of podcasting across mainstream and outcast platforms,...
+    摘要: 《新媒体与社会》，提前在线出版。<br />本文聚焦于多面向的巴西男性圈（manosphere）与红药丸哲学（TRP），提供了一个分析框架，以理解主流及边缘平台上播客的结构特征与实质内容，……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261510871?ai=pih&mi=3fnskx&af=R
+
+- [Communication Research] (35 分)
+    时间: 2026-12-28 05:04:02+00:00
+    标题: Exploring the Impact of Narrative Framing on Intergroup Attitudes and Prosocial Behavior Through Immigrants’ Testimonial Narratives
+    标题: 探讨叙事框架通过移民证词叙事对群体间态度与亲社会行为的影响
+    摘要: Communication Research, Ahead of Print. <br />Narratives are central to human life, yet their influence on social psychological outcomes requires further systematic investigation. This study examined testimonial narratives about work-related immigration in two large pre-registered online experiments ...
+    摘要: 传播研究，预印本。<br />叙事是人类生活的核心，但其对社会心理结果的影响仍需进一步系统研究。本研究通过两项大型预注册在线实验，考察了关于工作相关移民的证言叙事……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00936502261514513?af=R
+
+- [New Media & Society] (35 分)
+    时间: 2026-12-18 09:20:40+00:00
+    标题: Social media accounts as digital possessions: Understanding attachment amidst platform disruption
+    标题: 社交媒体账号作为数字财产：理解平台动荡中的依恋
+    摘要: New Media & Society, Ahead of Print. <br />This study theorizes social media accounts as digital possessions that constitute the extension of self in the algorithmic age. We bridge theories of possession attachment, the extended self, and work on personalized algorithms to explore how individuals ...
+    摘要: 《新媒体与社会》，提前在线出版。<br />本研究将社交媒体账户理论化为数字财产，其在算法时代构成了自我的延伸。我们结合占有依恋理论、延伸自我理论以及个性化算法研究，探讨个体如何……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261513493?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (35 分)
+    时间: 2026-12-21 03:48:06+00:00
+    标题: ‘I couldn’t show my scars without showing my scars’. On the etho-entrepreneurial labour of health and illness content creators
+    标题: “我不能展示我的伤疤而不暴露我的伤疤”——论健康与疾病内容创作者的伦理创业劳动
+    摘要: New Media & Society, Ahead of Print. <br />Little is known about how social media users sharing lived experiences of health and illness understand and navigate the intertwining of self-exposure and experience with attention, engagement and reach. This limits our understanding of their work as a ...
+    摘要: 《新媒体与社会》，提前在线出版。<br />关于分享健康与疾病生活经历的社交媒体用户如何理解并应对自我暴露及经历与关注度、参与度和影响力之间的交织关系，我们知之甚少。这限制了我们对其作为……工作的理解。
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261514956?ai=pih&mi=3fnskx&af=R
+
+- [Journal of the Association for Information Science & Technology (JASIST)] (35 分)
+    时间: NaT
+    标题: Data science as an instrumental practice: Constitution, reading, and return
+    标题: 作为工具性实践的数据科学：构成、解读与回归
+    摘要: Journal of the Association for Information Science and Technology, EarlyView.
+    摘要: 信息科学与技术协会杂志，早期预览版。
+    链接: https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.70152?af=R
+
+- [New Media & Society] (35 分)
+    时间: 2026-12-16 10:21:36+00:00
+    标题: Crowds and clouds: Protest drones as atmospheric media infrastructures
+    标题: 人群与云层：作为大气媒介基础设施的抗议无人机
+    摘要: New Media & Society, Ahead of Print. <br />Civic drones are transforming protest documentation, yet their role as infrastructural systems organizing visibility remains undertheorized. Analyzing Israel’s 2023–2025 anti-government demonstrations, we examine the “Drone Commando,” a volunteer ...
+    摘要: 《新媒体与社会》，预出版。<br />公民无人机正在改变抗议记录方式，然而其作为组织可见性的基础设施系统的作用仍缺乏充分理论探讨。通过分析以色列2023至2025年的反政府示威活动，我们考察了“无人机突击队”这一志愿者……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261513478?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (28 分)
+    时间: 2026-12-18 09:04:29+00:00
+    标题: Wired together or pulled apart? Parent–child digital dynamics of family life in Europe
+    标题: 紧密相连还是渐行渐远？欧洲家庭生活中的亲子数字动态
+    摘要: New Media & Society, Ahead of Print. <br />Families across Europe are increasingly entangled with digital devices and platforms, raising questions as to whether and how parent–child digital practices weaken or strengthen established developmental pathways, particularly the path from family support ...
+    摘要: 《新媒体与社会》，提前在线出版。<br />欧洲各地的家庭日益与数字设备和平台紧密交织，这引发了关于亲子数字实践是否以及如何削弱或强化既定发展路径的疑问，尤其是从家庭支持到……的路径。
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261513087?ai=pih&mi=3fnskx&af=R
+
+- [New Media & Society] (25 分)
+    时间: 2026-12-26 08:37:08+00:00
+    标题: Idols you cannot meet: Localized affect and uneven media access in Polish aidoru fandom
+    标题: 无法相见的偶像：波兰偶像粉丝圈中的本土化情感与不均等的媒体接触
+    摘要: New Media & Society, Ahead of Print. <br />Transnational fandoms are often conceptualized as communities organized around a singular, globally shared media object. This assumption overlooks uneven conditions of media circulation and access. This article challenges that perspective through a case ...
+    摘要: 《新媒体与社会》，预出版。<br />跨国粉丝群体常被构想为围绕单一、全球共享的媒体对象组织起来的社群。这一假设忽视了媒体流通与获取的不均衡条件。本文通过一个案例挑战这一视角……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261517088?ai=pih&mi=3fnskx&af=R
+
+- [American Sociological Review] (25 分)
+    时间: 2026-12-26 06:47:44+00:00
+    标题: Dual Loyalties in International Organizations: How Politics and Expertise Shape Global Norms
+    标题: 国际组织中的双重忠诚：政治与专业知识如何塑造全球规范
+    摘要: American Sociological Review, Ahead of Print. <br />How are global norms developed or modified? Explanations diverge on the relative importance of power politics and scientific expertise, and they are generally silent about the individuals who make norms. We propose an analytic framework and methodological ...
+    摘要: 《美国社会学评论》，提前在线出版。<br />全球规范是如何形成或修改的？各种解释在权力政治与科学专长的相对重要性上存在分歧，且通常对制定规范的个体保持沉默。我们提出一个分析框架和方法论……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00031224261508487?af=R
