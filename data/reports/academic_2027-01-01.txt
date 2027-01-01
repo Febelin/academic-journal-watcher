@@ -1,0 +1,44 @@
+学术期刊监控日报（Academic Journal Watcher）
+生成时间：2027-01-01 21:32
+
+【个性化推荐】根据你的研究兴趣挑出的最新学术文章：
+
+- [New Media & Society] (35 分)
+    时间: 2026-12-30 07:59:29+00:00
+    标题: From downlink to cloud: A membrane heuristic for satellite ground station platformization
+    标题: 从下行链路到云端：卫星地面站平台化的膜启发式方法
+    摘要: New Media & Society, Ahead of Print. <br />This article examines how satellite ground stations are integrated into hyperscale cloud infrastructures. As cloud providers like Amazon Web Services (AWS) connect satellite downlinks to cloud services, ground stations become platformized passage points ...
+    摘要: 《新媒体与社会》，预出版。<br />本文探讨了卫星地面站如何融入超大规模云基础设施。随着亚马逊云服务（AWS）等云提供商将卫星下行链路连接至云服务，地面站成为了平台化的通道节点……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/14614448261520979?ai=pih&mi=3fnskx&af=R
+
+- [Communication Research] (35 分)
+    时间: 2026-12-29 10:46:57+00:00
+    标题: Modeling Time in Media Series: Long Memory, Negativity, and Persistence
+    标题: 媒体系列中的时间建模：长记忆、负面性与持续性
+    摘要: Communication Research, Ahead of Print. <br />Communication research typically models media series as if shocks either fade quickly or persist indefinitely. I show that neither is the case. Across measures, estimators, and specifications, media series display long memory, persisting beyond what short-...
+    摘要: 《传播研究》，提前在线出版。<br />传播研究通常将媒体系列建模为冲击要么迅速消退，要么无限持续。我表明这两种情况都不成立。在不同的测量、估计方法和规格设定下，媒体系列显示出长记忆性，其持续性超出了短期……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/00936502261511110?af=R
+
+- [International Journal of Press/Politics] (18 分)
+    时间: 2026-12-31 05:53:47+00:00
+    标题: Garbage In, Garbage Out: Examining How Online Survey Data Quality Shapes Health Outcome Estimates Across Two Public Health Studies
+    标题: 垃圾进，垃圾出：探讨在线调查数据质量如何影响两项公共卫生研究中的健康结果估计
+    摘要: Health Promotion Practice, Ahead of Print. <br />Online data collection has become increasingly popular in public health research for its efficiency and accessibility. However, the risk of poor-quality data remains a challenge when collecting data online. The purpose of the study was to quantify how ...
+    摘要: 《健康促进实践》，提前在线出版。<br />在线数据收集因其效率和可及性在公共卫生研究中越来越受欢迎。然而，在线收集数据时，数据质量不佳的风险仍然是一个挑战。本研究的目的是量化……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/15248399261515755?af=R
+
+- [International Journal of Press/Politics] (8 分)
+    时间: 2026-12-29 12:17:30+00:00
+    标题: Supporting Psychological Well-Being With Peer-Led Physical Activity: A Pilot Study of the Fitness Buddies Model in a Military-Connected Population
+    标题: 通过同伴主导的体育活动支持心理健康：军事关联人群中健身伙伴模式的初步研究
+    摘要: Health Promotion Practice, Ahead of Print. <br />Military-connected individuals, including service members, veterans, and spouses, face many stressors but often do not seek or receive adequate resources to support their psychological well-being. Interventions that promote social connection through ...
+    摘要: 健康促进实践，提前在线发布。<br />与军人相关的个体，包括现役军人、退伍军人及其配偶，面临诸多压力源，但往往未能寻求或获得足够的资源来支持他们的心理健康。通过……促进社会联系的干预措施
+    链接: https://journals.sagepub.com/doi/abs/10.1177/15248399261517817?af=R
+
+- [International Journal of Press/Politics] (8 分)
+    时间: 2026-12-29 10:58:58+00:00
+    标题: Feasibility of a Digital Intervention to Reduce Sugar-Sweetened Beverage Consumption Among Black Adults: A Mixed-Methods Pilot Randomized Controlled Trial
+    标题: 减少黑人成年人含糖饮料摄入的数字干预可行性：一项混合方法试点随机对照试验
+    摘要: Health Promotion Practice, Ahead of Print. <br />iSIPsmarter, a theory-based digital sugar-sweetened beverage (SSB) reduction intervention, includes six Core modules with SSB and weight monitoring. Developed with an Appalachian population, it demonstrated efficacy in this primarily White sample. Given ...
+    摘要: 《健康促进实践》，提前在线出版。<br />iSIPsmarter是一项基于理论的数字含糖饮料（SSB）减量干预措施，包含六个核心模块，涉及SSB和体重监测。该干预措施针对阿巴拉契亚人群开发，在这一以白人为主的样本中显示出有效性。鉴于……
+    链接: https://journals.sagepub.com/doi/abs/10.1177/15248399261516125?af=R
